@@ -16,26 +16,12 @@ images to fit the display area.
 Use Python 3.10 or newer with Tkinter installed. On Windows, enable Tcl/Tk
 support in the Python installer. No pip packages are needed.
 
-Open a terminal in this folder and run:
-
-```powershell
-python main.py
-```
-
-The standard-library `os.path` helpers find `images` beside the game file.
-The images therefore load even when the terminal is in a different folder.
-The program does not need `pathlib` or any additional packages.
-
-On Windows, `py main.py` is another option. To check that Tkinter is available,
-run `python -m tkinter`. A graphical desktop is required.
-
 ## How to play
 
 1. Choose one of the four answers.
 2. Read the correct/incorrect feedback and revealed answer.
 3. Press Next question.
-4. After question five, press Show final score.
-5. Press Restart to play again with a score of zero.
+4. After question five you will see your final score
 
 Each correct answer earns one point. Incorrect answers do not lose points.
 Questions appear in a fixed order. There are no timers or extra features.
@@ -132,11 +118,3 @@ Also check manually that answering twice does not add points, Next does not
 skip an unanswered question, missing images are labelled, and Restart resets
 the score. Try `calculate_score(-1, True)` to see an explicit validation error.
 
-## Small practice exercises
-
-1. Change the window title or title font.
-2. Replace one placeholder with your own outline.
-3. Change an incorrect answer option in `questions.py`.
-4. Predict the return values of the logic functions before running them.
-
-Follow your university's rules on acknowledging AI assistance.
