@@ -11,7 +11,7 @@ Guess the car is a simple interactive quiz developed using Python. Players are s
 
 ## Installation
 Requirements:
-1. Python 3.
+1. Python.
 2. Tkinter.
 3. All project files and the images folder.
 
